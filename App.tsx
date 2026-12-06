@@ -403,7 +403,7 @@ function App() {
                 <div className="hero-visual">
                   <div className="hero-card-glow" />
                   <div className="hero-image-frame">
-                    <img src="https://poppapz-poppapz-impo-28h2.bolt.host/S__32915487.jpg" alt="ครูพี่อาเธอร์สอนวิทยาศาสตร์" />
+                    <img src="/S__32915487.jpg" alt="ครูพี่อาเธอร์สอนวิทยาศาสตร์" />
                     <div className="floating-lesson-card"><span className="lesson-icon"><MonitorPlay size={18} /></span><span><small>{L({ th: 'กำลังเรียนอยู่', en: 'Now studying' }, lang)}</small><b>Cell &amp; Genetics</b></span><span className="lesson-play"><Play size={13} fill="currentColor" /></span></div>
                     <div className="floating-score-card"><span className="score-ring">92<span>%</span></span><span><small>Mastery Score</small><b>{L({ th: 'เก่งขึ้นทุกวัน', en: 'Better every day' }, lang)}</b></span></div>
                   </div>
