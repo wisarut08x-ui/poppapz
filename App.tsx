@@ -358,6 +358,10 @@ function App() {
           </a>
           <nav className={`main-nav ${mobileMenu ? 'open' : ''}`}>
             {navLinks.map((link) => <a key={link.href} href={link.href} onClick={() => setMobileMenu(false)}>{L(link.label, lang)}</a>)}
+            <div className="mobile-nav-auth">
+              <button className="mobile-login-button" onClick={() => { setMobileMenu(false); setAuthMode('login'); setShowAuth(true); }}>{L({ th: 'เข้าสู่ระบบ', en: 'Log in' }, lang)}</button>
+              <button className="mobile-signup-button" onClick={() => { setMobileMenu(false); setAuthMode('signup'); setShowAuth(true); }}>{L({ th: 'สมัครสมาชิก', en: 'Sign up' }, lang)} <ArrowRight size={16} /></button>
+            </div>
           </nav>
           <div className="nav-actions">
             <LangSwitch lang={lang} onSwitch={setLang} />
