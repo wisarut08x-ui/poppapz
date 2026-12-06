@@ -1,9 +1,18 @@
-import { createClient } from '@supabase/supabase-js';
+import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 
-const supabaseUrl = import.meta.env.VITE_SUPABASE_URL as string;
-const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY as string;
+const supabaseUrl = import.meta.env.VITE_SUPABASE_URL as string | undefined;
+const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
 
-export const supabase = createClient(supabaseUrl, supabaseAnonKey);
+// Creating the client with missing credentials throws at module load and blanks
+// the entire site, so build it only when the config exists and fail lazily instead.
+export const supabase: SupabaseClient | null = supabaseUrl && supabaseAnonKey
+  ? createClient(supabaseUrl, supabaseAnonKey)
+  : null;
+
+function requireDb(): SupabaseClient {
+  if (!supabase) throw new Error('database connection failed: Supabase is not configured');
+  return supabase;
+}
 
 export type GradeLevel =
   | 'ป.4' | 'ป.5' | 'ป.6'
@@ -35,7 +44,7 @@ export async function checkRegistrationDuplicates(
   firstName: string,
   lastName: string,
 ): Promise<DuplicateCheckResult> {
-  const { data, error } = await supabase.rpc('check_registration_duplicates', {
+  const { data, error } = await requireDb().rpc('check_registration_duplicates', {
     p_email: email,
     p_student_phone: studentPhone,
     p_first_name: firstName,
@@ -51,7 +60,8 @@ export async function checkRegistrationDuplicates(
 }
 
 export async function createAccount(profile: StudentProfile, password: string): Promise<{ needsLogin: boolean }> {
-  const { data, error } = await supabase.auth.signUp({
+  const db = requireDb();
+  const { data, error } = await db.auth.signUp({
     email: profile.email,
     password,
     options: {
@@ -70,7 +80,7 @@ export async function createAccount(profile: StudentProfile, password: string): 
 
   if (data.session) {
     // Email confirmation is off: the user is signed in immediately. Insert the profile row now.
-    const { error: insertError } = await supabase.from('profiles').insert({
+    const { error: insertError } = await db.from('profiles').insert({
       email: profile.email,
       first_name: profile.first_name,
       last_name: profile.last_name,
@@ -88,7 +98,8 @@ export async function createAccount(profile: StudentProfile, password: string): 
 }
 
 export async function loginSingleSession(email: string, password: string): Promise<void> {
-  const { error } = await supabase.auth.signInWithPassword({ email, password });
+  const db = requireDb();
+  const { error } = await db.auth.signInWithPassword({ email, password });
   if (error) throw error;
   // 1 account = 1 device: revoke every other session of this user.
   await supabase.auth.signOut({ scope: 'others' });
