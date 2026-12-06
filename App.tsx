@@ -122,7 +122,7 @@ const products: Product[] = [
       { th: 'Mini Quiz พร้อมเฉลย', en: 'Mini Quiz with Answers' },
     ],
     tag: { th: 'เริ่มต้น 199.-', en: 'From ฿199' },
-    mascot: '/images/mascot-note.png',
+    mascot: '/images/src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/mascot-note.png',
     formula: 'F = ma',
   },
   {
@@ -141,7 +141,7 @@ const products: Product[] = [
       { th: 'ติดตามความก้าวหน้า', en: 'Progress tracking' },
     ],
     tag: { th: 'ดูตัวอย่างฟรี', en: 'Free Preview' },
-    mascot: '/images/mascot-physics.png',
+    mascot: '/images/src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/mascot-physics.png',
     formula: 'E = mc²',
   },
   {
@@ -159,7 +159,7 @@ const products: Product[] = [
       { th: 'รายงาน Mastery Score', en: 'Mastery Score report' },
     ],
     tag: { th: 'สมัครสมาชิก', en: 'Membership' },
-    mascot: '/images/mascot-magnet.png',
+    mascot: '/images/src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/mascot-magnet.png',
   },
 ];
 
@@ -237,7 +237,7 @@ function LangSwitch({ lang, onSwitch }: { lang: Lang; onSwitch: (lang: Lang) => 
 function BrandMark({ size }: { size?: number }) {
   return (
     <span className="brand-mark brand-mark--img" style={size ? { width: size, height: size } : undefined}>
-      <img src="[https://wisarut08x-ui-poppap-62gf.bolt.host/](https://wisarut08x-ui-poppap-62gf.bolt.host/)arthur-logo.png" alt="Arthur TUTOR logo" />
+      <img src="[https://wisarut08x-ui-poppap-62gf.bolt.host/](https://wisarut08x-ui-poppap-62gf.bolt.host/)src="https://wisarut08x-ui-poppap-62gf.bolt.host/arthur-logo.png" alt="Arthur TUTOR logo" />
     </span>
   );
 }
@@ -424,8 +424,8 @@ function App() {
             </div>
             <aside className="quick-nav-cards" aria-label="ทางลัดการเรียน">
               <div className="quick-nav-heading"><span className="section-kicker">QUICK ACCESS</span><h2>{L({ th: 'เริ่มต้นจาก', en: 'Start from' }, lang)} <span>{L({ th: 'เป้าหมาย', en: 'your goal' }, lang)}</span></h2></div>
-              <button className="quick-nav-card junior-card" onClick={() => goToStudyPlan('junior')}><span className="quick-nav-icon"><BookOpen size={24} /></span><span><small>STUDY PLAN 01</small><strong>{L({ th: 'แผนการเรียน ม.ต้น', en: 'Junior High Plan' }, lang)}</strong><em>{L({ th: 'สอบเข้า ม.1 / ม.4 / Gifted / IJSO', en: 'Grade 7 / 10 entrance, Gifted, IJSO' }, lang)}</em></span><span className="quick-nav-arrow">{L({ th: 'คลิก', en: 'Go' }, lang)} <ArrowRight size={15} /></span><img className="nav-mascot animate-float" src="[https://wisarut08x-ui-poppap-62gf.bolt.host/](https://wisarut08x-ui-poppap-62gf.bolt.host/)mascot-prism.png" alt="" /></button>
-              <button className="quick-nav-card senior-card" onClick={() => goToStudyPlan('senior')}><span className="quick-nav-icon"><Sparkles size={24} /></span><span><small>STUDY PLAN 02</small><strong>{L({ th: 'แผนการเรียน ม.ปลาย', en: 'Senior High Plan' }, lang)}</strong><em>{L({ th: 'ชีววิทยา / เคมี / สอวน. / TCAS', en: 'Biology / Chemistry / SOWON / TCAS' }, lang)}</em></span><span className="quick-nav-arrow">{L({ th: 'คลิก', en: 'Go' }, lang)} <ArrowRight size={15} /></span><img className="nav-mascot animate-float" src="[https://wisarut08x-ui-poppap-62gf.bolt.host/](https://wisarut08x-ui-poppap-62gf.bolt.host/)mascot-microscope.png" alt="" /></button>
+              <button className="quick-nav-card junior-card" onClick={() => goToStudyPlan('junior')}><span className="quick-nav-icon"><BookOpen size={24} /></span><span><small>STUDY PLAN 01</small><strong>{L({ th: 'แผนการเรียน ม.ต้น', en: 'Junior High Plan' }, lang)}</strong><em>{L({ th: 'สอบเข้า ม.1 / ม.4 / Gifted / IJSO', en: 'Grade 7 / 10 entrance, Gifted, IJSO' }, lang)}</em></span><span className="quick-nav-arrow">{L({ th: 'คลิก', en: 'Go' }, lang)} <ArrowRight size={15} /></span><img className="nav-mascot animate-float" src="[https://wisarut08x-ui-poppap-62gf.bolt.host/](https://wisarut08x-ui-poppap-62gf.bolt.host/)src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/mascot-prism.png" alt="" /></button>
+              <button className="quick-nav-card senior-card" onClick={() => goToStudyPlan('senior')}><span className="quick-nav-icon"><Sparkles size={24} /></span><span><small>STUDY PLAN 02</small><strong>{L({ th: 'แผนการเรียน ม.ปลาย', en: 'Senior High Plan' }, lang)}</strong><em>{L({ th: 'ชีววิทยา / เคมี / สอวน. / TCAS', en: 'Biology / Chemistry / SOWON / TCAS' }, lang)}</em></span><span className="quick-nav-arrow">{L({ th: 'คลิก', en: 'Go' }, lang)} <ArrowRight size={15} /></span><img className="nav-mascot animate-float" src="[https://wisarut08x-ui-poppap-62gf.bolt.host/](https://wisarut08x-ui-poppap-62gf.bolt.host/)src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/mascot-microscope.png" alt="" /></button>
               <button className="quick-nav-card preview-card" onClick={() => setShowClassroom(true)}><span className="quick-nav-icon"><Play size={24} fill="currentColor" /></span><span><small>TRY BEFORE YOU JOIN</small><strong>{L({ th: 'ทดลองเรียนฟรี', en: 'Free Trial' }, lang)}</strong><em>{L({ th: 'ดูตัวอย่างการสอนของครูพี่อาเธอร์', en: "Watch Arthur's teaching style" }, lang)}</em></span><span className="quick-nav-arrow">{L({ th: 'ดูเลย', en: 'Watch' }, lang)} <ArrowRight size={15} /></span></button>
               <div className="quick-nav-note"><ShieldCheck size={16} /> {L({ th: 'เรียนอย่างมั่นใจ มีทีมแอดมินคอยดูแล', en: 'Learn with confidence — our admin team has your back' }, lang)}</div>
             </aside>
@@ -458,7 +458,7 @@ function App() {
                 <button className="campaign-cta" onClick={() => { setAuthMode('signup'); setShowAuth(true); }}>{L({ th: 'สมัครรับสิทธิ์เลย', en: 'Claim Offer Now' }, lang)} ➔</button>
               </div>
               <div className="campaign-visual">
-                <img className="campaign-mascot" src="[https://wisarut08x-ui-poppap-62gf.bolt.host/](https://wisarut08x-ui-poppap-62gf.bolt.host/)mascot-point.png" alt="มาสคอตพี่อาเธอร์" />
+                <img className="campaign-mascot" src="[https://wisarut08x-ui-poppap-62gf.bolt.host/](https://wisarut08x-ui-poppap-62gf.bolt.host/)src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/mascot-point.png" alt="มาสคอตพี่อาเธอร์" />
               </div>
             </div>
           </div>
@@ -546,9 +546,9 @@ function ProductCard({ product, index, lang, onOpen }: { product: Product; index
 
 function MascotCallout({ lang }: { lang: Lang }) {
   return (
-    <div className="mascot-callout reveal">
-      <img className="mascot-callout-img animate-float" src="[https://wisarut08x-ui-poppap-62gf.bolt.host/](https://wisarut08x-ui-poppap-62gf.bolt.host/)mascot-tip.png" alt="มาสคอตพี่อาเธอร์" />
-      <div className="mascot-callout-box">
+    <div className="src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/mascot-callout reveal">
+      <img className="src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/mascot-callout-img animate-float" src="[https://wisarut08x-ui-poppap-62gf.bolt.host/](https://wisarut08x-ui-poppap-62gf.bolt.host/)src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/mascot-tip.png" alt="มาสคอตพี่อาเธอร์" />
+      <div className="src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/src="https://wisarut08x-ui-poppap-62gf.bolt.host/mascot-callout-box">
         <span className="callout-tag"><Lightbulb size={13} /> {L({ th: 'จุดออกสอบบ่อย', en: 'Exam Hotspots' }, lang)}</span>
         <h3>{L({ th: 'เคล็ดลับจากพี่อาเธอร์', en: 'Arthur Tips' }, lang)}</h3>
         <p>{L({ th: 'ข้อสอบ Cell Division ส่วนใหญ่ออกที่ “ระยะเมทาเฟส” — จำลักษณะโครโมโซมที่ขยับเข้าเส้นศูนย์กลางเซลล์ แล้วคะแนนส่วนนี้หลุดไม่ได้แน่นอน', en: 'Most Cell Division questions hinge on metaphase — remember the chromosomes lining up along the cell equator, and that mark is yours to keep.' }, lang)}</p>
