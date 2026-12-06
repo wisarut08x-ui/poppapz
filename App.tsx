@@ -237,7 +237,7 @@ function LangSwitch({ lang, onSwitch }: { lang: Lang; onSwitch: (lang: Lang) => 
 function BrandMark({ size }: { size?: number }) {
   return (
     <span className="brand-mark brand-mark--img" style={size ? { width: size, height: size } : undefined}>
-      <img src="https://wisarut08x-ui-poppap-62gf.bolt.host/arthur-logo.png  https://wisarut08x-ui-poppap-62gf.bolt.host/arthur-logo.png" alt="Arthur TUTOR logo" />
+      <img src="https://poppapz-poppapz-impo-28h2.bolt.host/arthur-logo.png  https://poppapz-poppapz-impo-28h2.bolt.host/arthur-logo.png" alt="Arthur TUTOR logo" />
     </span>
   );
 }
@@ -403,7 +403,7 @@ function App() {
                 <div className="hero-visual">
                   <div className="hero-card-glow" />
                   <div className="hero-image-frame">
-                    <img src="https://wisarut08x-ui-poppap-62gf.bolt.host/S__32915487.jpg" alt="ครูพี่อาเธอร์สอนวิทยาศาสตร์" />
+                    <img src="https://poppapz-poppapz-impo-28h2.bolt.host/S__32915487.jpg" alt="ครูพี่อาเธอร์สอนวิทยาศาสตร์" />
                     <div className="floating-lesson-card"><span className="lesson-icon"><MonitorPlay size={18} /></span><span><small>{L({ th: 'กำลังเรียนอยู่', en: 'Now studying' }, lang)}</small><b>Cell &amp; Genetics</b></span><span className="lesson-play"><Play size={13} fill="currentColor" /></span></div>
                     <div className="floating-score-card"><span className="score-ring">92<span>%</span></span><span><small>Mastery Score</small><b>{L({ th: 'เก่งขึ้นทุกวัน', en: 'Better every day' }, lang)}</b></span></div>
                   </div>
@@ -424,8 +424,8 @@ function App() {
             </div>
             <aside className="quick-nav-cards" aria-label="ทางลัดการเรียน">
               <div className="quick-nav-heading"><span className="section-kicker">QUICK ACCESS</span><h2>{L({ th: 'เริ่มต้นจาก', en: 'Start from' }, lang)} <span>{L({ th: 'เป้าหมาย', en: 'your goal' }, lang)}</span></h2></div>
-              <button className="quick-nav-card junior-card" onClick={() => goToStudyPlan('junior')}><span className="quick-nav-icon"><BookOpen size={24} /></span><span><small>STUDY PLAN 01</small><strong>{L({ th: 'แผนการเรียน ม.ต้น', en: 'Junior High Plan' }, lang)}</strong><em>{L({ th: 'สอบเข้า ม.1 / ม.4 / Gifted / IJSO', en: 'Grade 7 / 10 entrance, Gifted, IJSO' }, lang)}</em></span><span className="quick-nav-arrow">{L({ th: 'คลิก', en: 'Go' }, lang)} <ArrowRight size={15} /></span><img className="nav-mascot animate-float" src="[https://wisarut08x-ui-poppap-62gf.bolt.host/](https://wisarut08x-ui-poppap-62gf.bolt.host/)mascot-prism.png" alt="" /></button>
-              <button className="quick-nav-card senior-card" onClick={() => goToStudyPlan('senior')}><span className="quick-nav-icon"><Sparkles size={24} /></span><span><small>STUDY PLAN 02</small><strong>{L({ th: 'แผนการเรียน ม.ปลาย', en: 'Senior High Plan' }, lang)}</strong><em>{L({ th: 'ชีววิทยา / เคมี / สอวน. / TCAS', en: 'Biology / Chemistry / SOWON / TCAS' }, lang)}</em></span><span className="quick-nav-arrow">{L({ th: 'คลิก', en: 'Go' }, lang)} <ArrowRight size={15} /></span><img className="nav-mascot animate-float" src="[https://wisarut08x-ui-poppap-62gf.bolt.host/](https://wisarut08x-ui-poppap-62gf.bolt.host/)mascot-microscope.png" alt="" /></button>
+              <button className="quick-nav-card junior-card" onClick={() => goToStudyPlan('junior')}><span className="quick-nav-icon"><BookOpen size={24} /></span><span><small>STUDY PLAN 01</small><strong>{L({ th: 'แผนการเรียน ม.ต้น', en: 'Junior High Plan' }, lang)}</strong><em>{L({ th: 'สอบเข้า ม.1 / ม.4 / Gifted / IJSO', en: 'Grade 7 / 10 entrance, Gifted, IJSO' }, lang)}</em></span><span className="quick-nav-arrow">{L({ th: 'คลิก', en: 'Go' }, lang)} <ArrowRight size={15} /></span><img className="nav-mascot animate-float" src="[https://poppapz-poppapz-impo-28h2.bolt.host/](https://poppapz-poppapz-impo-28h2.bolt.host/)mascot-prism.png" alt="" /></button>
+              <button className="quick-nav-card senior-card" onClick={() => goToStudyPlan('senior')}><span className="quick-nav-icon"><Sparkles size={24} /></span><span><small>STUDY PLAN 02</small><strong>{L({ th: 'แผนการเรียน ม.ปลาย', en: 'Senior High Plan' }, lang)}</strong><em>{L({ th: 'ชีววิทยา / เคมี / สอวน. / TCAS', en: 'Biology / Chemistry / SOWON / TCAS' }, lang)}</em></span><span className="quick-nav-arrow">{L({ th: 'คลิก', en: 'Go' }, lang)} <ArrowRight size={15} /></span><img className="nav-mascot animate-float" src="[https://poppapz-poppapz-impo-28h2.bolt.host/](https://poppapz-poppapz-impo-28h2.bolt.host/)mascot-microscope.png" alt="" /></button>
               <button className="quick-nav-card preview-card" onClick={() => setShowClassroom(true)}><span className="quick-nav-icon"><Play size={24} fill="currentColor" /></span><span><small>TRY BEFORE YOU JOIN</small><strong>{L({ th: 'ทดลองเรียนฟรี', en: 'Free Trial' }, lang)}</strong><em>{L({ th: 'ดูตัวอย่างการสอนของครูพี่อาเธอร์', en: "Watch Arthur's teaching style" }, lang)}</em></span><span className="quick-nav-arrow">{L({ th: 'ดูเลย', en: 'Watch' }, lang)} <ArrowRight size={15} /></span></button>
               <div className="quick-nav-note"><ShieldCheck size={16} /> {L({ th: 'เรียนอย่างมั่นใจ มีทีมแอดมินคอยดูแล', en: 'Learn with confidence — our admin team has your back' }, lang)}</div>
             </aside>
@@ -458,7 +458,7 @@ function App() {
                 <button className="campaign-cta" onClick={() => { setAuthMode('signup'); setShowAuth(true); }}>{L({ th: 'สมัครรับสิทธิ์เลย', en: 'Claim Offer Now' }, lang)} ➔</button>
               </div>
               <div className="campaign-visual">
-                <img className="campaign-mascot" src="[https://wisarut08x-ui-poppap-62gf.bolt.host/](https://wisarut08x-ui-poppap-62gf.bolt.host/)mascot-point.png" alt="มาสคอตพี่อาเธอร์" />
+                <img className="campaign-mascot" src="[https://poppapz-poppapz-impo-28h2.bolt.host/](https://poppapz-poppapz-impo-28h2.bolt.host/)mascot-point.png" alt="มาสคอตพี่อาเธอร์" />
               </div>
             </div>
           </div>
@@ -488,7 +488,7 @@ function App() {
 
         <section className="founder-section section-pad" id="founder">
           <div className="container founder-grid">
-            <div className="founder-portrait reveal"><div className="portrait-ring ring-one" /><div className="portrait-ring ring-two" /><img src="[https://wisarut08x-ui-poppap-62gf.bolt.host/](https://wisarut08x-ui-poppap-62gf.bolt.host/)S__32915487.jpg" alt="ครูพี่อาเธอร์ Arthur TUTOR" /><div className="portrait-sticker sticker-top"><Sparkles size={18} /><span>Science<br /><b>with heart</b></span></div><div className="portrait-sticker sticker-bottom"><Award size={17} /><span>17+ years<br /><b>of teaching</b></span></div></div>
+            <div className="founder-portrait reveal"><div className="portrait-ring ring-one" /><div className="portrait-ring ring-two" /><img src="[https://poppapz-poppapz-impo-28h2.bolt.host/](https://poppapz-poppapz-impo-28h2.bolt.host/)S__32915487.jpg" alt="ครูพี่อาเธอร์ Arthur TUTOR" /><div className="portrait-sticker sticker-top"><Sparkles size={18} /><span>Science<br /><b>with heart</b></span></div><div className="portrait-sticker sticker-bottom"><Award size={17} /><span>17+ years<br /><b>of teaching</b></span></div></div>
             <div className="founder-copy reveal"><span className="section-kicker">MEET YOUR MENTOR</span><h2>ครูพี่อาเธอร์ <span>(Arthur TUTOR)</span></h2><p className="founder-role">{L({ th: 'ผู้ก่อตั้งสถาบัน Chula A-Plus ชลบุรี', en: 'Founder of Chula A-Plus Chonburi' }, lang)}</p><p className="founder-intro">{L({ th: '“วิทยาศาสตร์ไม่ใช่เรื่องของการจำให้ได้มากที่สุด แต่คือการเข้าใจโลกใบนี้ให้ลึกขึ้นทีละนิด” พี่อาเธอร์เชื่อว่าทุกคนมีพื้นที่ให้เปล่งประกาย ขอแค่ได้เจอวิธีเรียนที่ใช่', en: '"Science is not about memorising the most — it is about understanding this world a little deeper each day." Arthur believes everyone can shine once they find the way they learn best.' }, lang)}</p><div className="stat-row"><div><strong>17<span>+</span></strong><small>{L({ th: 'ปีประสบการณ์สอน', en: 'Years of teaching' }, lang)}<br />{L({ th: 'ตั้งแต่ พ.ศ. 2552', en: 'since 2009' }, lang)}</small></div><div><strong>450K<span>+</span></strong><small>{L({ th: 'ผู้ติดตามเพจ', en: 'Page followers' }, lang)}<br />Arthur TUTOR</small></div><div><strong>31<span>+</span></strong><small>{L({ th: 'จังหวัดที่เคย', en: 'Provinces' }, lang)}<br />{L({ th: 'ไปบรรยาย', en: 'lectured in' }, lang)}</small></div></div><div className="expertise-line"><span>{L({ th: 'เชี่ยวชาญด้าน', en: 'Expertise' }, lang)}</span><b>{L({ th: 'วิทยาศาสตร์', en: 'Science' }, lang)}</b><b>{L({ th: 'คณิตศาสตร์', en: 'Maths' }, lang)}</b><b>{L({ th: 'ชีววิทยา', en: 'Biology' }, lang)}</b><b>{L({ th: 'เคมี', en: 'Chemistry' }, lang)}</b><b>Science EP</b></div><div className="quote-card"><span className="quote-mark">“</span><p>{L({ th: 'ไม่มีเด็กคนไหนไม่เก่ง', en: "No child is 'bad at science'" }, lang)}<br /><strong>{L({ th: 'มีเพียงเด็กที่ยังไม่ค้นพบศักยภาพของตัวเอง', en: '— some just have not found their potential yet' }, lang)}</strong></p><small>Every Dream Matters. Every student has the potential to shine.</small></div><a className="social-link" href="https://www.facebook.com/ArthurTutor123" target="_blank" rel="noreferrer"><Facebook size={17} /> Facebook: ArthurTutor123 <span>#พี่เธ่อติววิทย์</span><ArrowRight size={16} /></a></div>
           </div>
         </section>
@@ -547,7 +547,7 @@ function ProductCard({ product, index, lang, onOpen }: { product: Product; index
 function MascotCallout({ lang }: { lang: Lang }) {
   return (
     <div className="mascot-callout reveal">
-      <img className="mascot-callout-img animate-float" src="[https://wisarut08x-ui-poppap-62gf.bolt.host/](https://wisarut08x-ui-poppap-62gf.bolt.host/)mascot-tip.png" alt="มาสคอตพี่อาเธอร์" />
+      <img className="mascot-callout-img animate-float" src="[https://poppapz-poppapz-impo-28h2.bolt.host/](https://poppapz-poppapz-impo-28h2.bolt.host/)mascot-tip.png" alt="มาสคอตพี่อาเธอร์" />
       <div className="mascot-callout-box">
         <span className="callout-tag"><Lightbulb size={13} /> {L({ th: 'จุดออกสอบบ่อย', en: 'Exam Hotspots' }, lang)}</span>
         <h3>{L({ th: 'เคล็ดลับจากพี่อาเธอร์', en: 'Arthur Tips' }, lang)}</h3>
