@@ -237,7 +237,7 @@ function LangSwitch({ lang, onSwitch }: { lang: Lang; onSwitch: (lang: Lang) => 
 function BrandMark({ size }: { size?: number }) {
   return (
     <span className="brand-mark brand-mark--img" style={size ? { width: size, height: size } : undefined}>
-      <img src="https://poppapz-poppapz-impo-28h2.bolt.host/arthur-logo.png  https://poppapz-poppapz-impo-28h2.bolt.host/arthur-logo.png" alt="Arthur TUTOR logo" />
+     <img src="https://poppapz-poppapz-impo-28h2.bolt.host/arthur-logo.png" alt="Arthur TUTOR logo" />
     </span>
   );
 }
