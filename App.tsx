@@ -385,7 +385,7 @@ function App() {
               <span className="splash-dot">.</span>
               <span className="splash-dot">.</span>
             </div>
-            <div className="splash-sub">รอสักครู้นะจ้ะ</div>
+            <div className="splash-sub">รอสักครู่นะจ๊ะ</div>
           </div>
         </div>
       )}
