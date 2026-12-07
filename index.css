@@ -519,3 +519,19 @@ body { font-size: 16px; }
     pointer-events: none;
   }
 }
+@media (max-width: 760px) {
+  .mobile-nav-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(2, 6, 16, 0.78);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    z-index: 90;
+    animation: fadeInBackdrop 0.25s ease forwards;
+  }
+}
+
+@keyframes fadeInBackdrop {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
