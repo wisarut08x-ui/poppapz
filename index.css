@@ -685,3 +685,21 @@ body { font-size: 16px; }
   color: #e2e8f0;
   font-weight: 500;
 }
+/* === Video Cover Thumbnail Polish === */
+.video-preview .video-grid-lines,
+.demo-video-cover::before {
+  opacity: 0.15 !important;
+}
+
+.video-preview .video-play,
+.demo-video-cover .demo-play {
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55), 0 0 0 6px rgba(255, 255, 255, 0.25);
+  z-index: 5;
+}
+
+.video-preview .video-label,
+.demo-video-cover .demo-chapter {
+  background: linear-gradient(to top, rgba(6, 11, 25, 0.92) 0%, rgba(6, 11, 25, 0.55) 70%, transparent 100%);
+  padding: 16px 14px 10px;
+  border-radius: 0 0 14px 14px;
+}    
