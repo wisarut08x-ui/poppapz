@@ -485,3 +485,37 @@ body { font-size: 16px; }
 .auth-field-error svg { flex-shrink: 0; margin-top: 3px; color: #f87171; }
 .auth-form--page .auth-invalid { border-color: #f87171 !important; box-shadow: 0 0 0 3px rgba(248,113,113,.14) !important; }
 .auth-form--page .auth-invalid:focus { border-color: #f87171 !important; }
+/* Mobile Menu Bounce Animation & Backdrop Dim */
+@keyframes menuBounceDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-18px) scale(0.97);
+  }
+  65% {
+    opacity: 1;
+    transform: translateY(5px) scale(1.01);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 760px) {
+  .main-nav {
+    z-index: 999 !important;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75) !important;
+  }
+  .main-nav.open {
+    animation: menuBounceDown 0.36s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  }
+  .main-nav.open::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: rgba(3, 8, 20, 0.76);
+    backdrop-filter: blur(4px);
+    z-index: -1;
+    pointer-events: none;
+  }
+}
