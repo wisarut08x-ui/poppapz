@@ -377,6 +377,7 @@ function App() {
             <button className="mobile-menu-button" onClick={() => setMobileMenu(!mobileMenu)} aria-label="เปิดเมนู"><Menu size={22} /></button>
           </div>
         </div>
+        {mobileMenu && <div className="mobile-nav-backdrop" onClick={() => setMobileMenu(false)} />}
       </header>
 
       <main>
