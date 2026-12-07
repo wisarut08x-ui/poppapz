@@ -265,6 +265,17 @@ function App() {
   const [rocket, setRocket] = useState<{ id: number; from: { x: number; y: number }; to: { x: number; y: number } } | null>(null);
   const bagIconRef = useRef<HTMLButtonElement>(null);
   const [bagBounce, setBagBounce] = useState(false);
+  const [showSplash, setShowSplash] = useState(true);
+  const [hideSplash, setHideSplash] = useState(false);
+
+  useEffect(() => {
+    const t1 = window.setTimeout(() => setShowSplash(false), 1200);
+    const t2 = window.setTimeout(() => setHideSplash(true), 1750);
+    return () => {
+      window.clearTimeout(t1);
+      window.clearTimeout(t2);
+    };
+  }, []);
 
   useEffect(() => { document.documentElement.lang = lang; }, [lang]);
 
@@ -342,6 +353,42 @@ function App() {
 
   return (
     <div className="app-shell">
+      {!hideSplash && (
+        <div className={`arthur-splash ${!showSplash ? 'fade-out' : ''}`} aria-hidden="true">
+          <div className="splash-stars" />
+          <div className="splash-planet-pink" />
+          <div className="splash-planet-teal" />
+          <div className="splash-planet-big" />
+
+          <div className="splash-astronaut">
+            <svg viewBox="0 0 120 120" width="110" height="110" fill="none">
+              <rect x="28" y="66" width="64" height="36" rx="16" fill="#38bdf8" opacity="0.25" />
+              <rect x="36" y="64" width="48" height="36" rx="14" fill="#ffffff" stroke="#cbd5e1" strokeWidth="3" />
+              <rect x="46" y="72" width="28" height="16" rx="5" fill="#e0f2fe" />
+              <text x="60" y="84" textAnchor="middle" fill="#0f172a" fontSize="11" fontWeight="900" fontFamily="sans-serif">A+</text>
+              <circle cx="60" cy="42" r="24" fill="#ffffff" stroke="#cbd5e1" strokeWidth="3" />
+              <circle cx="60" cy="42" r="17" fill="#0f172a" />
+              <path d="M50 34 C53 30, 62 30, 66 34" stroke="#38bdf8" strokeWidth="2.5" strokeLinecap="round" />
+              <rect x="24" y="68" width="11" height="22" rx="5.5" fill="#ffffff" stroke="#cbd5e1" strokeWidth="2.5" />
+              <circle cx="29.5" cy="88" r="5" fill="#f59e0b" />
+              <rect x="85" y="68" width="11" height="22" rx="5.5" fill="#ffffff" stroke="#cbd5e1" strokeWidth="2.5" />
+              <circle cx="90.5" cy="88" r="5" fill="#f59e0b" />
+              <rect x="43" y="98" width="13" height="12" rx="6" fill="#cbd5e1" />
+              <rect x="64" y="98" width="13" height="12" rx="6" fill="#cbd5e1" />
+            </svg>
+          </div>
+
+          <div className="splash-text-wrap">
+            <div className="splash-title">
+              <span>Loading</span>
+              <span className="splash-dot">.</span>
+              <span className="splash-dot">.</span>
+              <span className="splash-dot">.</span>
+            </div>
+            <div className="splash-sub">รอสักครู้นะจ้ะ</div>
+          </div>
+        </div>
+      )}
       <div className="top-ribbon">
         <div className="container ribbon-inner">
           <span><Sparkles size={14} /> {L({ th: 'เปิดโลกการเรียนรู้ที่เป็นของคุณ', en: 'Open a world of learning that belongs to you' }, lang)}</span>
