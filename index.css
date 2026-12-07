@@ -262,7 +262,7 @@ body { font-size: 16px; }
 .support-socials { display: flex; justify-content: space-between; gap: 6px; padding-top: 11px; margin-top: 4px; border-top: 1px solid rgba(157, 197, 249, .1); }
 .support-socials a { display: inline-flex; align-items: center; justify-content: center; flex: 1; height: 30px; color: #88a1c4; border: 1px solid rgba(143, 182, 234, .18); border-radius: 8px; }
 
-@media (max-width: 920px) { .campaign-card { grid-template-columns: 1.2fr .8fr; padding: 34px 30px 30px; margin-top: 56px; }.decor-moon { display: none; }.mascot-callout { grid-template-columns: 120px 1fr; }.mascot-callout-img { max-width: 120px; } }
+@media (max-width: 920px) { .campaign-card { grid-template-columns: 1.2fr .8fr; padding: 34px 30px 30px; margin-top: 56px; }.decor-moon { display: none; }.nav-mascot { width: 58px; height: auto; right: 64px; }.mascot-callout { grid-template-columns: 120px 1fr; }.mascot-callout-img { max-width: 120px; } }
 @media (max-width: 760px) { .campaign-card { display: block; padding: 28px 22px 218px; margin-top: 40px; }.campaign-visual { display: contents; }.campaign-mascot { bottom: -6px; right: -12px; width: 220px; height: auto; }.campaign-decor { inset: -40px; }.decor-party { left: 2%; }.decor-rocket { right: 3%; }.lang-switch { padding: 6px 9px; }.lang-switch button { font-size: 11px; }.mascot-callout { display: block; margin-top: 26px; }.mascot-callout-img { max-width: 118px; margin-bottom: -10px; margin-left: 14px; position: relative; z-index: 1; }.mascot-callout-box:before { display: none; }.lesson-tabs { flex-direction: column; gap: 9px; }.product-mascot { width: 88px; }.product-formula { right: 98px; font-size: 13px; } }
 
 /* ── Course catalog (book covers) ─────────────────────────────── */
