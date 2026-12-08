@@ -2,28 +2,32 @@
 
 ## Product intent & audience
 
-- Arthur TUTOR — tutoring/education platform with a membership system (login + registration flows), Thai-language audience.
-- Recent focus: parity between desktop and mobile experiences for auth (login/register) entry points.
+- Arthur TUTOR — Thai-language tutoring/education platform with membership system (login/registration flows); course catalog with course cards, detail modals, shopping bag ("ใส่กระเป๋า"), and search.
+- Target audience includes parents and older adults — readability/legibility is an explicit priority (large, high-contrast text).
+- Recent focus: parity between desktop and mobile experiences (auth entry points, cards, modals).
 
 ## Brand personality & voice
 
-- Thai-language UI; friendly, service-oriented tone in responses ("ครับ/แล้ว" politeness particles used).
-- Registration CTA uses a yellow "สมัครสมาชิก" button; login is a secondary "เข้าสู่ระบบ" button.
+- Thai-language UI; friendly, service-oriented tone (politeness particles "ครับ").
+- Registration CTA is a yellow "สมัครสมาชิก" button; login is secondary "เข้าสู่ระบบ".
 
 ## Visual design & UX direction
 
-- Desktop auth modal: two-column layout with a decorative left banner (image/text) and form on the right.
-- Mobile: hamburger menu (≡, top-right) opens nav list; login + yellow register buttons appended at the bottom below a divider; menu auto-closes on tap.
-- Mobile auth modal: hide left banner, single full-width column form, vertical scroll with no overflow; larger fonts/touch targets for small screens.
-- Breakpoint-specific CSS rules used to hide/adapt modal banner on mobile.
+- Dark navy theme; high-contrast light-slate text palette established for body text: #E2E8F0 (card descriptions), #F1F5F9 (modal content lists), #CBD5E1 (sub-labels); muted grays brightened globally in modals, bag, search, quick-view.
+- Course cards: description 14px/1.6 line-height; grade-level pill (ป.1 / ม.ต้น / ม.ปลาย) 12.5px semibold, balanced padding, must not overlap course code; "+ ใส่กระเป๋า" button 13.5px whitespace-nowrap; price text bolder.
+- Equal-height cards per row via h-full/flex; no text overflow on mobile.
+- Detail modal: "เนื้อหาในคอร์สนี้" list 15.5px with extra item spacing; top 3 info boxes (สถาบันกวดวิชา / สอนโดย / จำนวนครั้งที่เรียน) — sub-labels 13px #CBD5E1, values 15px.
+- Desktop auth modal: two-column with decorative left banner; mobile: single full-width column, banner hidden via breakpoint CSS, larger fonts/touch targets.
+- Mobile nav: hamburger (≡, top-right) with login + yellow register buttons below a divider; auto-closes on tap.
 
 ## Decisions, constraints & rationale
 
-- Entry files live in project root (not `/src`); `index.html` previously pointed to nonexistent `/src/main.tsx` causing build failure — fixed to reference root entry files.
-- Auth buttons live only in the header/modal on desktop; mobile menu needed them added for feature parity.
+- Layouts, card grids, and color themes must stay intact; only font sizes/contrast may change — accessibility changes are non-destructive.
+- Entry files live in project root (not `/src`); `index.html` was fixed to reference root entry files after a build failure.
+- Auth buttons exist in header/modal (desktop) and mobile menu for parity.
 
 ## Open questions & assumptions
 
-- Assumed yellow = brand accent color for primary registration CTA; confirm full brand palette/typography later.
-- Breakpoint values for mobile styles not yet documented; verify consistency across components.
-- Desktop auth modal behavior after mobile changes (banner retained) assumed unchanged per requirement.
+- Yellow assumed as brand accent for primary CTA; full palette/typography still to confirm.
+- Mobile breakpoint values not documented; verify consistency across components.
+- Baseline mobile description size was 9px (now 12.5px) — confirm no remaining undersized text elsewhere.
